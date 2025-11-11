@@ -1,0 +1,60 @@
+body {
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-image: url(22.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.game {
+  position: relative;
+  width: 600px;
+  height: 200px;
+  background-color: white;
+  border: 2px solid #333;
+  overflow: hidden;
+}
+
+#color{
+  background-color: black;
+  width:100%;
+  height:100%;
+}
+
+#dino {
+  position: absolute;
+  bottom: 0;
+  width: 40px;
+  height: 40px;
+}
+
+#cactus {
+  position: absolute;
+  bottom: 0;
+  width: 20px;
+  height: 40px;
+  right: 0;
+}
+
+.jump {
+  animation: jump 0.5s ease-out;
+}
+
+@keyframes jump {
+  0%   { bottom: 0px; }
+  50%  { bottom: 80px; }
+  100% { bottom: 0px; }
+}
+
+@keyframes cactusMove {
+  0% { right: -20px; }
+  100% { right: 600px; }
+}
+
+#cactus {
+  animation: cactusMove 1.2s infinite linear;
+}
